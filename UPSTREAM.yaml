@@ -1,0 +1,5 @@
+# Upstream provenance for vendored sources.
+# Each entry records the upstream repo, the commit the vendored copy matches,
+# the subdirectory in upstream, the license, and files that differ (empty = exact match).
+
+sources: {}

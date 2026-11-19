@@ -1,0 +1,5 @@
+# Compiled BOF objects are build artifacts — run `make` to produce them.
+pack/module_source/bof/**/*.o
+
+# Build byproducts
+src/**/*.o
