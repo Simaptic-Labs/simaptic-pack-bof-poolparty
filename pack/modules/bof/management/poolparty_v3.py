@@ -11,7 +11,7 @@ class Module:
     def generate(context: ModuleContext) -> ModuleResult:
         listener_name = context.params["Listener"]
         language = context.params["Language"]
-        pid = int(context.params["Pid"])
+        pid = int(context.params.get("Pid", "0") or "0")
 
         shellcode = generate_pic_shellcode(context.main_menu, listener_name, language)
 
