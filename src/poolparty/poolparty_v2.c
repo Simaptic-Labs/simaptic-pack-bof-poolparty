@@ -118,7 +118,7 @@ typedef struct _PUBLIC_OBJECT_TYPE_INFORMATION {
     ULONG              Reserved[22];
 } PUBLIC_OBJECT_TYPE_INFORMATION, *PPUBLIC_OBJECT_TYPE_INFORMATION;
 
-/* WORKER_FACTORY_BASIC_INFORMATION (subset used: StartParameter, StartRoutine) */
+/* WORKER_FACTORY_BASIC_INFORMATION (subset used: StartParameter) */
 typedef struct _WORKER_FACTORY_BASIC_INFORMATION {
     LARGE_INTEGER   Timeout;
     LARGE_INTEGER   RetryTimeout;
@@ -129,13 +129,12 @@ typedef struct _WORKER_FACTORY_BASIC_INFORMATION {
     BOOLEAN         MayCreate;
     BOOLEAN         CreateInProgress;
     BOOLEAN         InsertedIntoQueue;
-    BOOLEAN         Bindable;
+    BOOLEAN         Shutdown;
     ULONG           BindingCount;
-    ULONG           ThreadCount;
-    ULONG           ActiveThreadCount;
-    ULONG           GoalThreadCount;
+    ULONG           ThreadMinimum;
+    ULONG           ThreadMaximum;
     ULONG           PendingWorkerCount;
-    ULONG           WaitingNotificationCount;
+    ULONG           WaitingWorkerCount;
     ULONG           TotalWorkerCount;
     ULONG           ReleaseCount;
     LONGLONG        InfiniteWaitGoal;

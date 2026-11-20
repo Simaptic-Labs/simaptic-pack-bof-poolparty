@@ -14,6 +14,8 @@ class Module:
         pid = int(context.params.get("Pid", "0") or "0")
 
         shellcode = generate_pic_shellcode(context.main_menu, listener_name, language)
+        if not shellcode:
+            return ModuleResult(data="", error="Failed to generate PIC shellcode for listener")
 
         bof_data = context.read_source_bytes(context.module.bof.x64)
         b64_bof_data = base64.b64encode(bof_data).decode("utf-8")

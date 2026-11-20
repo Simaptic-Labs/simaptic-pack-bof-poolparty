@@ -7,7 +7,6 @@
 # API (beacon.h). All eight share one build recipe.
 
 CC_x64 := x86_64-w64-mingw32-gcc
-CC_x86 := i686-w64-mingw32-gcc
 OUTBASE := pack/module_source/bof
 SRC := src/poolparty
 CFLAGS_BOF := -c -masm=intel -Wall -Wno-multichar -DBOF -I $(SRC)
