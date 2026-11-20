@@ -1,0 +1,62 @@
+name: poolparty_v3
+authors:
+  - name: Alon Leviev
+    handle: '0xDeku'
+    link: https://github.com/SafeBreach-Labs/PoolParty
+  - name: Anthony Rose
+    handle: '@Cx01N'
+    link: https://twitter.com/Cx01N_
+description: |
+  Beacon Object File (BOF) that injects shellcode into a remote process by
+  corrupting a TP_WAIT callback (PoolParty Variant 3). Does not call
+  CreateRemoteThread or NtCreateThreadEx — evades thread-creation detections.
+  Generates Empire agent shellcode from the specified listener and injects into
+  the target PID. x64 only.
+software: ''
+tactics: [TA0005]
+techniques: [T1055]
+background: false
+output_extension:
+needs_admin: false
+opsec_safe: false
+language: bof
+min_language_version: ''
+comments:
+  - https://github.com/SafeBreach-Labs/PoolParty
+options:
+  - name: Listener
+    description: >-
+      HTTP[S] listener to use for shellcode generation (HTTP[S] only — SMB and foreign
+      listeners are not supported).
+    required: true
+    value: ''
+  - name: Language
+    description: Language of the agent shellcode to generate.
+    required: true
+    value: powershell
+    strict: true
+    suggested_values:
+      - powershell
+      - csharp
+      - ironpython
+  - name: Pid
+    description: Process ID of the remote process to inject into.
+    required: true
+    value: ''
+    type: integer
+  - name: Architecture
+    description: Architecture of the BOF to use (x64 only).
+    required: true
+    value: x64
+    strict: true
+    suggested_values:
+      - x64
+bof:
+  x86: ''
+  x64: bof/management/poolparty_v3/poolparty_v3.x64.o
+  entry_point: ''
+  format_string: 'ib'
+script_path: ''
+script_end: ''
+advanced:
+  custom_generate: true
