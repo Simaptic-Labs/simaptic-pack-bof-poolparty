@@ -20,4 +20,7 @@ Every vendored source under `src/<tool>/` is pinned to an upstream commit in
 [`UPSTREAM.yaml`](UPSTREAM.yaml). CI rebuilds each module from that pinned source.
 
 <!-- sources:start -->
+| Source | Upstream | Commit | License |
+|---|---|---|---|
+| `src/poolparty` | [SafeBreach-Labs/PoolParty](https://github.com/SafeBreach-Labs/PoolParty) | [`77e968b`](https://github.com/SafeBreach-Labs/PoolParty/tree/77e968b35f4bad74add33ea8a2b0b5ed9543276c) | BSD-3-Clause |
 <!-- sources:end -->
