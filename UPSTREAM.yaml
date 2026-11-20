@@ -2,4 +2,24 @@
 # Each entry records the upstream repo, the commit the vendored copy matches,
 # the subdirectory in upstream, the license, and files that differ (empty = exact match).
 
-sources: {}
+sources:
+  poolparty:
+    repo: https://github.com/SafeBreach-Labs/PoolParty
+    commit: 77e968b35f4bad74add33ea8a2b0b5ed9543276c
+    path: PoolParty
+    license: BSD-3-Clause
+    author: SafeBreach Labs (Alon Leviev)
+    # The upstream project is a C++ console app; every .c here is an Empire
+    # BOF re-implementation of the same technique (adapted from PR 1530 on
+    # BC-SECURITY/Empire-Sponsors feat/poolparty-bof-bundle). beacon.h is the
+    # Cobalt Strike BOF API header, independent of the upstream project.
+    differs:
+      - poolparty_v1.c
+      - poolparty_v2.c
+      - poolparty_v3.c
+      - poolparty_v4.c
+      - poolparty_v5.c
+      - poolparty_v6.c
+      - poolparty_v7.c
+      - poolparty_v8.c
+      - beacon.h

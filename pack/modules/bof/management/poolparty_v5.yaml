@@ -1,0 +1,64 @@
+name: poolparty_v5
+authors:
+  - name: Alon Leviev
+    handle: '0xDeku'
+    link: https://github.com/SafeBreach-Labs/PoolParty
+  - name: Anthony Rose
+    handle: '@Cx01N'
+    link: https://twitter.com/Cx01N_
+description: |
+  Beacon Object File (BOF) that injects shellcode into a remote process via a
+  TP_ALPC port callback (PoolParty Variant 5). Uses NtAlpcCreatePort,
+  NtAlpcSetInformation, NtAlpcConnectPort, and TpAllocAlpcCompletion DFRs.
+  Creates a temporary ALPC port to allocate a FULL_TP_ALPC with shellcode as
+  the callback, writes it into the target, then connects to a named ALPC port
+  associated with the target's IoCompletion port to trigger execution. Does not
+  call CreateRemoteThread or NtCreateThreadEx. x64 only.
+software: ''
+tactics: [TA0005]
+techniques: [T1055]
+background: false
+output_extension:
+needs_admin: false
+opsec_safe: false
+language: bof
+min_language_version: ''
+comments:
+  - https://github.com/SafeBreach-Labs/PoolParty
+options:
+  - name: Listener
+    description: >-
+      HTTP[S] listener to use for shellcode generation (HTTP[S] only — SMB and foreign
+      listeners are not supported).
+    required: true
+    value: ''
+  - name: Language
+    description: Language of the agent shellcode to generate.
+    required: true
+    value: powershell
+    strict: true
+    suggested_values:
+      - powershell
+      - csharp
+      - ironpython
+  - name: Pid
+    description: Process ID of the remote process to inject into.
+    required: true
+    value: ''
+    type: integer
+  - name: Architecture
+    description: Architecture of the BOF to use (x64 only).
+    required: true
+    value: x64
+    strict: true
+    suggested_values:
+      - x64
+bof:
+  x86: ''
+  x64: bof/management/poolparty_v5/poolparty_v5.x64.o
+  entry_point: ''
+  format_string: 'ib'
+script_path: ''
+script_end: ''
+advanced:
+  custom_generate: true

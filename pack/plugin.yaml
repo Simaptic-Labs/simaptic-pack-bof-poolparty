@@ -2,9 +2,12 @@ authors:
 - handle: '@BCSecurity'
   link: https://bc-security.org
   name: BC Security
+dependencies:
+- name: csharp-core
+  version: '>=1.1.0'
 description: PoolParty thread-pool BOFs (SafeBreach Labs)
 module_source_dir: module_source
 modules_dir: modules
 name: bof-poolparty
 plugin_api: 1
-version: 0.0.0
+version: 1.0.0
