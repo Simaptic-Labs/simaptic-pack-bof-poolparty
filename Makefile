@@ -3,7 +3,7 @@
 #
 # Upstream: https://github.com/SafeBreach-Labs/PoolParty (BSD-3-Clause)
 # The upstream is a C++ console app; the .c files here are Empire BOF ports
-# taken from Empire-Sponsors PR 1530 and adapted to the Cobalt Strike BOF
+# taken from simaptic-ce PR 1530 and adapted to the Cobalt Strike BOF
 # API (beacon.h). All eight share one build recipe.
 
 CC_x64 := x86_64-w64-mingw32-gcc

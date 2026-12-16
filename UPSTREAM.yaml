@@ -11,7 +11,7 @@ sources:
     author: SafeBreach Labs (Alon Leviev)
     # The upstream project is a C++ console app; every .c here is an Empire
     # BOF re-implementation of the same technique (adapted from PR 1530 on
-    # BC-SECURITY/Empire-Sponsors feat/poolparty-bof-bundle). beacon.h is the
+    # Simaptic-Labs/simaptic-ce feat/poolparty-bof-bundle). beacon.h is the
     # Cobalt Strike BOF API header, independent of the upstream project.
     differs:
       - poolparty_v1.c
