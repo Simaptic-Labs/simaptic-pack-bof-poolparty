@@ -9,7 +9,7 @@ jobs:
   pack:
     uses: Simaptic-Labs/simaptic-pack-ci/.github/workflows/pack.yml@d0d55e45ef22e1353a841160e83f80d615cd9ea0
     with:
-      empire-ref: v8
+      empire-ref: main
       build-bofs: true
     secrets:
       CI_APP_ID: ${{ secrets.CI_APP_ID }}
