@@ -6,9 +6,9 @@ permissions:
   contents: read
 jobs:
   pack:
-    uses: Simaptic-Labs/simaptic-pack-ci/.github/workflows/pack.yml@d0d55e45ef22e1353a841160e83f80d615cd9ea0
+    uses: Simaptic-Labs/simaptic-pack-ci/.github/workflows/pack.yml@3e88062edd168a696c3336ea4b83c022c3767cfd
     with:
-      empire-ref: main
+      simaptic-ref: main
       build-bofs: true
       release: true
     secrets:
