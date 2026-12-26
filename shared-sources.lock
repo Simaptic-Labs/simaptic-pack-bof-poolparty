@@ -1,4 +1,4 @@
-empire_pack_ci: 116db60ce4b0634061c644a6e49d1e9a884aff66
+simaptic_pack_ci: 116db60ce4b0634061c644a6e49d1e9a884aff66
 files: {}
 roots:
 - bof/management
