@@ -8,15 +8,14 @@ They are for authorized security testing, red-team engagements and research only
 
 ## Provenance
 
-- The modules are generated from Empire core. A fix is made in core and brought
-  over with `tools/port-from-core` or regeneration; it is not made by hand here.
+- The modules are maintained in this repository, and a fix is a PR here.
 - Shared source files (listed in `shared-sources.lock`) are copies kept in step
   with `simaptic-pack-ci`'s `shared-sources.yaml` through sync PRs. Do not edit one
   in this repository.
-- CI is the reusable workflow of `Simaptic-Labs/simaptic-pack-ci`, pinned by full
-  commit SHA in `.github/workflows/`.
+- CI is the reusable workflow of `Simaptic-Labs/simaptic-pack-ci`, called by its
+  `v1` tag in `.github/workflows/`. Only that repository's admins can move the tag.
 
 ## Reporting
 
-Report security issues through the Empire project's security process (core
-Empire), not as an issue or PR in this repository.
+Report security issues privately through [GitHub's form](https://github.com/Simaptic-Labs/simaptic-pack-ci/security/advisories/new),
+not as an issue or PR in this repository. One form covers every pack.
