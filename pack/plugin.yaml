@@ -10,4 +10,4 @@ module_source_dir: module_source
 modules_dir: modules
 name: bof-poolparty
 plugin_api: 1
-version: 1.0.0
+version: 1.0.2
