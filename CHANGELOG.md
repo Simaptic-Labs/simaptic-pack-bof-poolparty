@@ -7,6 +7,13 @@ option, major for a removed or renamed module or a removed option.
 
 ## [Unreleased]
 
+## [1.0.2]
+
+### Fixed
+
+- Every module loads on Simaptic CE. In 1.0.0, all 8 modules were skipped at
+  install, because they import the old `empire` package.
+
 ## [1.0.0]
 
 ### Added
